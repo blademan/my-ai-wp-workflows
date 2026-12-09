@@ -2,7 +2,7 @@
 title: WordPress PageSpeed Optimization Playbook (Bricks + FlyingPress)
 version: 2.0
 last_reviewed: 2026-10-01
-owner: Design in DC (DDC)
+owner: UnbrandedCode
 applies_to: Bricks Builder, FlyingPress, Scripts Organizer/child theme, Perfmatters, Fancy Animations
 ---
 
